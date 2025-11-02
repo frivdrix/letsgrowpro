@@ -1,0 +1,31 @@
+{
+  "name": "wixstro",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "wix dev",
+    "build": "wix build",
+    "preview": "wix preview",
+    "release": "wix release",
+    "env": "wix env pull",
+    "check": "npx astro check --js-only",
+    "test:run": "vitest run",
+    "install-template": "npm i --force --legacy-peer-deps --include=dev --
+  },
+  "dependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@astrojs/cloudflare": "~12.5.3",
+    "@astrojs/react": "^4.2.3",
+    "@astrojs/tailwind": "^6.0.2",
+    "@hello-pangea/dnd": "^18.0.1",
+    "@hookform/resolvers": "^5.0.1",
+    "@radix-ui/react-accordion": "^1.2.10"
+    "@radix-ui/react-alert-dialog": "^1.1.13"
+    "@radix-ui/react-aspect-ratio": "^1.1.6"
+    "@radix-ui/react-avatar": "^1.1.9",
+    "@radix-ui/react-checkbox": "^1.3.1",
+    "@radix-ui/react-collapsible": "^1.1.10"
+    "@radix-ui/react-context-menu": "^2.2.14"
+
+
+
